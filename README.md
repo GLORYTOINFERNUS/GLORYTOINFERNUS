@@ -1,16 +1,17 @@
-## Hi there 👋
+  <p align="center">
+⠀⠀⠀⠀♰⠀    <img src=https://komarev.com/ghpvc/?username=GLORYTOINFERNUS&style=plastic&color=grey>
+    <br>
+⠀⠀⠀ ࣪⠀⠀𓏵⠀⠀ ׅ　 okay 2 interact ⠀⠀ྀི
+  <br>
+⠀⠀⠀⠀♰⠀   𓈒  ⠀they⠀ ﾉ⠀she   ✙
+  <br>
+    <br>
+⠀⠀⠀⠀⏔⏔⏔ ꒰ ᧔ෆ᧓ ꒱ ⏔⏔⏔
+<br>
+⠀⠀⠀⠀౿ ݁⠀⠀.⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀ ︵⠀⠀｡⠀⠀Ꮺ ˚
 
-<!--
-**GLORYTOINFERNUS/GLORYTOINFERNUS** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<br> 
 
-Here are some ideas to get you started:
+ <img src="https://i.postimg.cc/x1s7Q4Gm/stamp-1779211958-a7b3233481c04b7fae6cb01c8d1f1d20.png" width="99">
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+</p>
